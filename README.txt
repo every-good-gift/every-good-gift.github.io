@@ -1,3 +1,6 @@
+VERSION 2.1 — MAKE IT YOUR OWN EDITION
+12 selectable themes, font, text size and decoration settings. Existing journal and profile storage keys are unchanged. Back up your journal before deploying. Upload to the same repository and keep the same URL.
+
 EVERY GOOD GIFT — VERSION 2.0
 A little journal of Jehovah's loving care. Inspired by James 1:17.
 Independent personal journal; not an official Jehovah's Witnesses app.
