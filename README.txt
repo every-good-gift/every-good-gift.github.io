@@ -1,25 +1,24 @@
-EVERY GOOD GIFT · v2.3 — Little Moments & A Little Love
+EVERY GOOD GIFT v2.4 — A Little More Love
 Independent Bible-inspired personal journal; not an official Jehovah’s Witnesses app.
 
-BEFORE UPDATING
-1. Open the current installed app and download a usable backup. For private entries, use the password-protected option and keep the password safe.
-2. Extract this ZIP. Upload ALL 18 files in the archive (not the ZIP) to the root of the SAME repository: https://github.com/every-good-gift/every-good-gift.github.io
-3. Commit to main and check Actions / Pages deployment for success.
-4. Open https://every-good-gift.github.io/ online. Finish any active journal writing. In Settings > Help & Support > App updates, check for updates. Close and reopen the same app if necessary. Version 2.3 appears at the bottom of Settings. Do not clear browser data or uninstall to update. Do not downgrade after using new features or encryption.
-5. Before sharing widely, verify on real iPhone/iPad, Android, and desktop browsers with sample entries. Back up and test restore. Confirm the new app works offline after the first successful online setup.
+INSTALL UPDATE
+1. Export a usable backup from the existing app, preferably password-protected.
+2. Extract the ZIP and upload all 37 files to the root of the same GitHub repository:
+   https://github.com/every-good-gift/every-good-gift.github.io
+   Commit together to main. Existing app-v23.js and v23.css may remain on the repository; the new index references only the version 2.4 files.
+3. Confirm successful Pages deployment in Actions. Open the same website online:
+   https://every-good-gift.github.io/
+4. In Settings > Help & Support > App updates, check for an update. Finish and save any open writing before reopening. Version 2.4 is displayed in Settings.
+5. Do not uninstall or clear site data. Test on actual devices before wider distribution.
 
-NEW IN 2.3
-A Little Love: Settings > Journal Companion > Show companion (off initially). Choose Bunny, Cat, Otter, Sheep, Bear, Dog, Squirrel, Elephant or Dolphin. Revised approved soft-outline, pastel companion illustrations, with transparent backgrounds, stored locally with the app. Pets appear only in the floating Hug control (and the Settings chooser), not in the Today header. The floating Hug button reveals a short pre-written message; Another Hug selects a new one from a shuffled 365-message collection shared by all pets. Save favorites under Saved hugs. Optional name; disable at any time. No AI, journal analysis, feeding, or pet responsibilities. The artwork gently moves as a whole, with a happy reaction and an evening sleep cue; separate animated eyelids or articulated limbs are not included. Original encouragements and scripture references are not official JW publications or independently doctrinally reviewed.
+WHAT IS NEW
+- All nine approved companions have local frame-based animations with localized artwork movement on Hug and Another Hug. Daytime open-eye/blink frames, breathing and evening sleepy appearance; respect motion Off and system Reduce Motion. The original art is retained as the resting pose. Shared messages, saved hugs, names and optional companion setting are unchanged.
+- Remember > A year of good gifts: choose a year, Preview booklet, Download PDF or Share PDF. The PDF is produced entirely on-device without the print dialog. Each page is rendered as an image in the PDF (text is not selectable/searchable). Includes cover, gifts, photos, reflections, scriptures, people and qualities; separate prayer journal and saved hugs are not included. Share requires browser file sharing support; if unavailable, download and share from Files. Some mobile browsers may open the PDF instead of downloading automatically. Optional Print remains dependent on browser support.
+- Decorative header motifs are placed in their own area before the scripture, rather than behind text or cards. Added bottom scroll space for the floating companion.
+- Photo capture/attachment workflow, existing storage keys, PIN vault format, and journal features retained from revised v2.3. Backup metadata now says 2.4. No account, cloud storage, analytics or external PDF library added.
 
-All 12 themes have distinct local decorative motifs with subtle animations or transitions. Animation mode: Gentle, Full or Off; device reduced-motion preferences override them. Existing journal, prayer, photo, memory, theme, draft, backup, calendar, and PIN code is retained and adapted rather than rebuilt. Help & Support includes 26 searchable FAQs, device-specific install steps, calendar steps, privacy policy, restore and troubleshooting. Current app icon is retained.
+PRIVACY
+Exported PDFs and regular JSON backups are separate unencrypted files. Keep them secure. PIN is optional and cannot protect files outside the app. A compromised device, browser or malicious authorized update can expose journal data. Existing AES-GCM vault and CSP code retained, not independently audited. Use device security and secure backups. Hosting may process ordinary connection data. External scripture links use their destination website.
 
-PRIVACY AND SECURITY
-Same storage keys and vault format as v2.2. App code and images are loaded locally from the published origin; no account, analytics, journal database or automatic sync is added. The host can process ordinary connection data. External scripture links disclose the reference to the destination. A meta Content Security Policy limits scripts to the same origin, rejects inline executable handlers and restricts resource origins. Existing inline styles remain allowed. On GitHub Pages this is a meta policy, not a full server-header security configuration. The encryption routines use AES-256-GCM with PBKDF2-SHA256 (600,000 iterations). PIN is off by default; short PINs can be guessed offline, and name/preferences remain unencrypted. Use device passcodes and separate password-protected backups. Regular backups are plaintext. No PIN/password recovery. Data is vulnerable to a compromised device, browser, or authorized malicious update. Not independently security-audited. Avoid editing in multiple tabs. If existing data cannot be read, the app refuses to overwrite it and can export the original stored payload for recovery.
-
-TEST RESULTS / LIMITATIONS
-PASS: JavaScript syntax, HTML unique IDs/no inline event attributes, synthetic Chromium UI (onboarding, pet selection, next message, favorites, disable, FAQ search, save including script-like text displayed literally), simulated v2.2 data load (gift, prayer, relationship tag, favorite, theme, profile), and Node Web Crypto tests of the actual encryption routines (roundtrip, wrong PIN and tampered ciphertext rejection). 365 unique short messages and 26 FAQ entries counted. QR code independently decoded to the original site. Hosted and file navigation was blocked by this environment; synthetic browser tests used in-memory storage and embedded artwork, with CSP and service-worker registration bypassed in the test harness only. Real HTTPS, live CSP enforcement, service-worker cache/update, full PIN UI flow, real-device storage and compatibility, and full backup/restore workflow need testing on the published app. No live repository or website has been modified. This is a release candidate until those checks pass. Keep a backup and do not distribute broadly before testing.
-
-REVISED PET ARTWORK BUILD
-The displayed version remains 2.3. The service-worker cache identifier has changed to every-good-gift-v2.3-pets-r2 so existing installations can refresh the illustrations. All nine art files and the companion sizing CSS are revised; journal code, storage format, and app icon remain unchanged.
-
-Revised build checks: all nine WebP images decoded; synthetic Chromium verified fixed floating Cat, no pet in header, Another Hug, saving, and disabling. Local HTTP navigation was blocked by the testing environment, so live service worker and real-device verification remain pending.
+VERIFICATION / LIMITATIONS
+JavaScript syntax and unique HTML IDs verified; all files referenced in offline cache exist. Simulated Chromium using embedded assets, in-memory storage and CSP removed only in the test harness: existing sample v2.3 gifts, prayers and preferences loaded; all nine pet selections, Hug and Another Hug, disable/re-enable, and multi-page PDF download tested. PDF file parsed and sample pages rendered successfully. Browser navigation was blocked in the environment, so live service worker installation, actual offline behavior, update migration, iOS/Android share sheets, real storage and PIN flows remain to be verified. No live website or repository has been modified. This is a release candidate. Test with sample entries and back up before deployment.
